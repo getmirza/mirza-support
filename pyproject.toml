@@ -1,0 +1,9 @@
+[project]
+name = "mirza-support"
+version = "0.1.0"
+description = "Passive, draft-only personal-account support triage for Mirza"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
